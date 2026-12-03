@@ -32,12 +32,16 @@ I build AI-powered applications end to end: retrieval pipelines and ML models on
 | **[KisaanSathi](https://github.com/Prathmesh2492004/KisaanSathi)** | AI assistant for farmers: retrieves government schemes, checks eligibility against rule files for 12 schemes (PM-KISAN, PMFBY, KCC and more) and points farmers to the right help | RAG · ChromaDB · sentence-transformers · LLaMA 3.3 (Groq) · FastAPI · React + Vite |
 | **[CareerSage AI](https://github.com/Prathmesh2492004/CareerSageAI)** | Career recommendation system for 10th and 12th grade students, combining academic scores with an aptitude test | scikit-learn · Flask · React · SQLite |
 | **[Brain Tumor Detection](https://github.com/Prathmesh2492004/Brain-Tumor-Detection)** | CNN classifier for brain MRI scans with 92%+ accuracy *(team project)* | TensorFlow · CNN · Python |
-| **[Intellix AI](https://github.com/Prathmesh2492004/Intellix-AI)** | Desktop AI assistant for natural-language queries *(team project)* | Python · Gemini API |
+| **[Intellix AI](https://github.com/Prathmesh2492004/Intellix-AI)** | Desktop chat assistant with multi-turn context *(team project)* | Python · Tkinter · Gemini API |
 
 **Data analytics:**
 [E-commerce Sales & Customer Analytics](https://github.com/Prathmesh2492004/Ecommerce-Sales-Customer-Analytics) ·
 [Vendor Performance Analysis](https://github.com/Prathmesh2492004/Vendor-Performance-Analysis) ·
 [HR Analytics Dashboard](https://github.com/Prathmesh2492004/HR-Analytics-Dashboard)
+
+**Also built:**
+[Abacus Practice Studio](https://prathmesh2492004.github.io/abacus-practice-studio/) (live: 11 practice modes, mock exams, voice answers) ·
+[BookIT](https://github.com/Prathmesh2492004/BookIT) (auditorium booking with clash detection)
 
 ---
 
