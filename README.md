@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Prathmesh2492004/Prathmesh2492004/output/grid.svg" width="100%" alt="GitHub contribution graph for the last year"/>
+</p>
+
+<p align="center">
   <a href="https://portfolio-five-tan-v5c50lk83a.vercel.app/Prathmesh_Bhilegaonkar_Resume.pdf"><img src="https://img.shields.io/badge/Resume_(PDF)-1f6feb?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume (PDF)"/></a>
   <a href="https://www.linkedin.com/in/prathmesh-bhilegaonkar-297ba9233"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:prathmeshbhilegaonkar@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>

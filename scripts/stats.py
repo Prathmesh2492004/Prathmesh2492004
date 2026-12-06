@@ -1,4 +1,4 @@
-"""Build the GitHub activity card (stats.svg, dark theme) from the GraphQL API.
+"""Build the contribution grid (grid.svg) and activity card (stats.svg), dark theme, from the GraphQL API.
 
 Usage: GH_TOKEN=... python scripts/stats.py <out_dir> [login]
 Runs in the profile workflow and is published to the output branch.
@@ -13,7 +13,8 @@ QUERY = """query($login:String!){user(login:$login){
   repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100){
     totalCount
     nodes{languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}}
-  contributionsCollection{totalCommitContributions contributionCalendar{totalContributions}}}}"""
+  contributionsCollection{totalCommitContributions contributionCalendar{totalContributions
+    weeks{contributionDays{date weekday contributionCount contributionLevel}}}}}}"""
 
 SKIP_LANGS = {"Jupyter Notebook", "Procfile", "Dockerfile", "Makefile", "Batchfile", "Shell", "PowerShell", "Mako"}
 
@@ -83,18 +84,63 @@ def card(mode, metrics, shares):
     return svg(W, H, "".join(b), alt)
 
 
+LEVELS = {"NONE": "#161b22", "FIRST_QUARTILE": "#0e4429", "SECOND_QUARTILE": "#006d32",
+          "THIRD_QUARTILE": "#26a641", "FOURTH_QUARTILE": "#39d353"}
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
+def grid(mode, u):
+    """Contribution calendar for the last year, like GitHub's own graph."""
+    c = THEMES[mode]
+    cal = u["contributionsCollection"]["contributionCalendar"]
+    weeks = cal["weeks"]
+    W, P, LX = 960, 32, 68
+    cell = min(16, (W - LX - P) / len(weeks))
+    sq = cell - 3
+    top = 96
+    b = [t(P, 48, f'{cal["totalContributions"]:,} contributions in the last year', 18, c["title"], 600)]
+    b.append(t(W - P, 48, "Updated every 6 hours", 13, c["text"], 400, "end"))
+    for d, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        b.append(t(P, top + d * cell + sq - 2, name, 12, c["text"]))
+    last_month = None
+    for w, week in enumerate(weeks):
+        x = LX + w * cell
+        month = int(week["contributionDays"][0]["date"][5:7])
+        if month != last_month:
+            if w < len(weeks) - 2 and (last_month is not None or len(weeks) - w > 50):
+                b.append(t(x, top - 10, MONTHS[month - 1], 12, c["text"]))
+            last_month = month
+        for day in week["contributionDays"]:
+            y = top + day["weekday"] * cell
+            n = day["contributionCount"]
+            tip = f'{n} contribution{"s" if n != 1 else ""} on {day["date"]}'
+            b.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{sq:.1f}" height="{sq:.1f}" rx="2.5" '
+                     f'fill="{LEVELS[day["contributionLevel"]]}"><title>{tip}</title></rect>')
+    ly = top + 7 * cell + 20
+    lx = W - P - 5 * cell - 36
+    b.append(t(lx - 8, ly + sq - 2, "Less", 12, c["text"], 400, "end"))
+    for i, col in enumerate(LEVELS.values()):
+        b.append(f'<rect x="{lx + i * cell:.1f}" y="{ly:.1f}" width="{sq:.1f}" height="{sq:.1f}" rx="2.5" fill="{col}"/>')
+    b.append(t(lx + 5 * cell + 6, ly + sq - 2, "More", 12, c["text"]))
+    H = round(ly + sq + 26)
+    alt = f'GitHub contribution graph: {cal["totalContributions"]:,} contributions in the last year'
+    return svg(W, H, panel(W, H, c, 12) + "".join(b), alt)
+
+
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "dist"
     login = sys.argv[2] if len(sys.argv) > 2 else "Prathmesh2492004"
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:
         raise SystemExit("Set GH_TOKEN")
-    metrics, shares = summarise(fetch(login, token))
+    user = fetch(login, token)
+    metrics, shares = summarise(user)
     os.makedirs(out, exist_ok=True)
-    path = os.path.join(out, "stats.svg")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(card("dark", metrics, shares))
-    print("wrote", path)
+    for name, content in (("stats.svg", card("dark", metrics, shares)), ("grid.svg", grid("dark", user))):
+        path = os.path.join(out, name)
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(content)
+        print("wrote", path)
 
 
 if __name__ == "__main__":
