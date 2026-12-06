@@ -1,101 +1,92 @@
-<h1 align="center">Prathmesh Bhilegaonkar</h1>
-
 <p align="center">
-  <b>AI/ML & Full-Stack Developer</b> · B.Tech Computer Science, MIT ADT University, Pune (2026)
+  <img src="assets/header.svg" width="100%" alt="Prathmesh Bhilegaonkar, Software Developer: Python backend, full stack, AI/ML. Open to full-time roles. 2 internships. B.Tech CSE 2026. Pune, open to relocation."/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/prathmesh-bhilegaonkar-297ba9233"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:prathmeshbhilegaonkar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/Prathmesh2492004/portfolio"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/Prathmesh2492004/LeetCode"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://portfolio-five-tan-v5c50lk83a.vercel.app/Prathmesh_Bhilegaonkar_Resume.pdf"><img src="https://img.shields.io/badge/Resume_(PDF)-1f6feb?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume (PDF)"/></a>
+  <a href="https://www.linkedin.com/in/prathmesh-bhilegaonkar-297ba9233"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:prathmeshbhilegaonkar@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://portfolio-five-tan-v5c50lk83a.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 </p>
 
----
+<p align="center">
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#experience-and-education">Experience</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#contact">Contact</a>
+</p>
 
-### About
+## About
 
-I build AI-powered applications end to end: retrieval pipelines and ML models on the backend, React interfaces on the front, and the APIs that connect them.
+I'm a software developer who builds backend services and full-stack applications end to end: REST APIs in **FastAPI, Django and Node.js**, background workers with **Celery and Redis**, **PostgreSQL and MySQL** data models, retrieval-augmented generation (RAG) over real documents, and **React / Next.js** front ends.
 
-- 💼 **Currently:** Software Developer Intern at **Nova IoT Systems**, building applications that connect to IoT systems and present their data
-- 🔨 **Building:** [DevAssist](https://github.com/Prathmesh2492004/devassist), a codebase Q&A and automated PR-review tool using RAG with file-and-line citations
-- 🎯 **Looking for:** Full-time roles in Software Engineering, Data Science, Data Analytics and Full-Stack Development, available to join immediately
-- 🧩 **Practising:** Data structures and algorithms in Python and Java
+- **Looking for:** Full-time Software Engineer roles: Python backend, full stack, AI/ML engineering
+- **Currently:** Software Developer Intern at Nova IoT Systems, Pune (since Aug 2026)
+- **Education:** B.Tech, Computer Science Engineering, MIT ADT University (2026)
+- **Location:** Pune, India · open to relocation
+- **Resume:** [Download PDF](https://portfolio-five-tan-v5c50lk83a.vercel.app/Prathmesh_Bhilegaonkar_Resume.pdf)
 
----
+## Experience and education
 
-### Featured Projects
+<p align="center">
+  <img src="assets/experience.svg" width="100%" alt="Software Developer Intern, Nova IoT Systems, Pune (Aug 2026 to now): applications that turn live IoT sensor data into actionable results, React.js dashboards for real-time device data, connecting device data feeds into the application layer. Front-end Developer Intern, ITM Department, MIT ADT University (Jan to May 2026): React.js web application with forms, dashboards and authentication UI. B.Tech Computer Science Engineering, MIT ADT University (2026). Diploma in Information Technology, Pimpri Chinchwad Polytechnic (2023, 79%)."/>
+</p>
 
-| Project | What it does | Stack |
+## Featured projects
+
+<p align="center">
+  <a href="https://github.com/Prathmesh2492004/devassist"><img src="assets/card-devassist.svg" width="49%" alt="DevAssist: codebase Q&amp;A with citations and automatic pull request reviews. FastAPI, Next.js, PostgreSQL + pgvector, Redis, Celery"/></a>
+  <a href="https://github.com/Prathmesh2492004/KisaanSathi"><img src="assets/card-kisaansathi.svg" width="49%" alt="KisaanSathi (live): government scheme eligibility and multilingual RAG chat for farmers. FastAPI, ChromaDB, React"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Prathmesh2492004/weather-aware-truck-routing"><img src="assets/card-weather.svg" width="49%" alt="Weather-Aware Truck Routing: ranks routes by forecast weather at each checkpoint ETA. Django, React, Leaflet"/></a>
+  <a href="https://github.com/Prathmesh2492004/DukaanDost"><img src="assets/card-dukaandost.svg" width="49%" alt="DukaanDost: billing, stock and khata for kirana shops. React, Node.js, Express, MySQL"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Prathmesh2492004/spotter-fuel-route"><img src="assets/card-fuel.svg" width="49%" alt="Fuel Route API: cheapest fuel stops along a US truck route. Django, OSRM"/></a>
+  <a href="https://github.com/Prathmesh2492004/CareerSageAI"><img src="assets/card-careersage.svg" width="49%" alt="CareerSage AI: career recommendations from marks and an aptitude test. scikit-learn, Flask, React"/></a>
+</p>
+
+<p align="center"><sub>Click a card to open its repository. Live demos: <a href="https://kisaansathi-two.vercel.app">KisaanSathi</a> · <a href="https://prathmesh2492004.github.io/abacus-practice-studio/">Abacus Practice Studio</a></sub></p>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project | Description | Stack |
 |---|---|---|
-| **[DevAssist](https://github.com/Prathmesh2492004/devassist)** 🚧 | Answers questions about any codebase with cited sources, and reviews pull requests automatically through a GitHub App | FastAPI · Next.js 15 · PostgreSQL + pgvector · Redis · Celery · Claude API · Docker · Terraform |
-| **[KisaanSathi](https://github.com/Prathmesh2492004/KisaanSathi)** | AI assistant for farmers: retrieves government schemes, checks eligibility against rule files for 12 schemes (PM-KISAN, PMFBY, KCC and more) and points farmers to the right help | RAG · ChromaDB · sentence-transformers · LLaMA 3.3 (Groq) · FastAPI · React + Vite |
-| **[CareerSage AI](https://github.com/Prathmesh2492004/CareerSageAI)** | Career recommendation system for 10th and 12th grade students, combining academic scores with an aptitude test | scikit-learn · Flask · React · SQLite |
-| **[Brain Tumor Detection](https://github.com/Prathmesh2492004/Brain-Tumor-Detection)** | CNN classifier for brain MRI scans with 92%+ accuracy *(team project)* | TensorFlow · CNN · Python |
-| **[Intellix AI](https://github.com/Prathmesh2492004/Intellix-AI)** | Desktop chat assistant with multi-turn context *(team project)* | Python · Tkinter · Gemini API |
+| [Abacus Practice Studio](https://prathmesh2492004.github.io/abacus-practice-studio/) | Practice web app with 11 modes, Level 1-10 mock exams, voice answers and printable worksheets | JavaScript |
+| [Brain Tumor Detection](https://github.com/Prathmesh2492004/Brain-Tumor-Detection) | CNN classifier for brain MRI scans, 92%+ accuracy (team project) | TensorFlow, Python |
+| [Intellix AI](https://github.com/Prathmesh2492004/Intellix-AI) | Desktop chat assistant with multi-turn context (team project) | Python, Tkinter, Gemini API |
+| [E-commerce Analytics](https://github.com/Prathmesh2492004/Ecommerce-Sales-Customer-Analytics), [Vendor Performance](https://github.com/Prathmesh2492004/Vendor-Performance-Analysis), [HR Analytics](https://github.com/Prathmesh2492004/HR-Analytics-Dashboard) | Data analysis and interactive dashboards | SQL, Python, Power BI |
+| [Portfolio](https://github.com/Prathmesh2492004/portfolio) | Personal portfolio site | React, Vite |
 
-**Data analytics:**
-[E-commerce Sales & Customer Analytics](https://github.com/Prathmesh2492004/Ecommerce-Sales-Customer-Analytics) ·
-[Vendor Performance Analysis](https://github.com/Prathmesh2492004/Vendor-Performance-Analysis) ·
-[HR Analytics Dashboard](https://github.com/Prathmesh2492004/HR-Analytics-Dashboard)
+</details>
 
-**Also built:**
-[Abacus Practice Studio](https://prathmesh2492004.github.io/abacus-practice-studio/) (live: 11 practice modes, mock exams, voice answers) ·
-[BookIT](https://github.com/Prathmesh2492004/BookIT) (auditorium booking with clash detection)
-
----
-
-### Tech Stack
-
-**Languages**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-
-**AI / ML & Data**<br>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-ChromaDB-FF6446?style=flat-square"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-
-**Backend & Frontend**<br>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-
-**Databases, Cloud & Tools**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-
----
-
-### Certifications
-
-- Python for Data Science & Machine Learning (Udemy)
-- MySQL for Data Analytics and Data Science (in progress)
-
----
-
-### GitHub Stats
+## Skills
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prathmesh2492004&show_icons=true&hide_border=true&theme=github_dark&cache_seconds=86400" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathmesh2492004&layout=compact&hide_border=true&theme=github_dark&cache_seconds=86400" alt="Top languages"/>
+  <img src="assets/skills.svg" width="100%" alt="Skills. Languages: Python, Java, C++, JavaScript, SQL. Backend: FastAPI, Django, Flask, Node.js, Express, Celery, REST APIs, JWT auth. Frontend: React, Next.js, Tailwind CSS, Vite. AI/ML: RAG, LLM APIs, pgvector, ChromaDB, scikit-learn, TensorFlow, Pandas, NumPy. Data: PostgreSQL, MySQL, MongoDB, Redis, SQLite, Power BI. DevOps: Docker, GitHub Actions, Terraform, AWS, Vercel, Render, Git."/>
 </p>
 
+**Certifications:** Python for Data Science and Machine Learning · MySQL for Data Analytics and BI · Data Science · Full Stack Web Development
+
+## GitHub activity
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Prathmesh2492004/Prathmesh2492004/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph"/>
+  <img src="https://raw.githubusercontent.com/Prathmesh2492004/Prathmesh2492004/output/stats.svg" width="100%" alt="GitHub activity: contributions, commits, pull requests, public repositories and languages"/>
+</p>
+
+## Contact
+
+Email or LinkedIn is the fastest way to reach me.
+
+<p align="center">
+  <a href="https://portfolio-five-tan-v5c50lk83a.vercel.app/Prathmesh_Bhilegaonkar_Resume.pdf"><img src="https://img.shields.io/badge/Resume_(PDF)-1f6feb?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume (PDF)"/></a>
+  <a href="https://www.linkedin.com/in/prathmesh-bhilegaonkar-297ba9233"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:prathmeshbhilegaonkar@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://portfolio-five-tan-v5c50lk83a.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/Prathmesh2492004/LeetCode"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 </p>
