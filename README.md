@@ -41,19 +41,19 @@ I'm a software developer who builds backend services and full-stack applications
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/Prathmesh2492004/devassist"><img src="assets/card-devassist.svg" width="49%" alt="DevAssist: codebase Q&amp;A with citations and automatic pull request reviews. FastAPI, Next.js, PostgreSQL + pgvector, Redis, Celery"/></a>
   <a href="https://github.com/Prathmesh2492004/KisaanSathi"><img src="assets/card-kisaansathi.svg" width="49%" alt="KisaanSathi (live): government scheme eligibility and multilingual RAG chat for farmers. FastAPI, ChromaDB, React"/></a>
+  <a href="https://github.com/Prathmesh2492004/devassist"><img src="assets/card-devassist.svg" width="49%" alt="DevAssist: codebase Q&amp;A with citations and automatic pull request reviews. FastAPI, Next.js, PostgreSQL + pgvector, Redis, Celery"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Prathmesh2492004/weather-aware-truck-routing"><img src="assets/card-weather.svg" width="49%" alt="Weather-Aware Truck Routing: ranks routes by forecast weather at each checkpoint ETA. Django, React, Leaflet"/></a>
-  <a href="https://github.com/Prathmesh2492004/DukaanDost"><img src="assets/card-dukaandost.svg" width="49%" alt="DukaanDost: billing, stock and khata for kirana shops. React, Node.js, Express, MySQL"/></a>
+  <a href="https://github.com/Prathmesh2492004/Brain-Tumor-Detection"><img src="assets/card-braintumor.svg" width="49%" alt="Brain Tumor Detection (live): VGG16 MRI classifier, 95% test accuracy, with Grad-CAM heatmaps. Keras, NumPy, Flask"/></a>
+  <a href="https://github.com/Prathmesh2492004/CareerSageAI"><img src="assets/card-careersage.svg" width="49%" alt="CareerSage AI (live): top three careers from marks, an aptitude test and interests. scikit-learn, Flask, React"/></a>
 </p>
 <p align="center">
   <a href="https://github.com/Prathmesh2492004/spotter-fuel-route"><img src="assets/card-fuel.svg" width="49%" alt="Fuel Route API: cheapest fuel stops along a US truck route. Django, OSRM"/></a>
-  <a href="https://github.com/Prathmesh2492004/CareerSageAI"><img src="assets/card-careersage.svg" width="49%" alt="CareerSage AI: career recommendations from marks and an aptitude test. scikit-learn, Flask, React"/></a>
+  <a href="https://github.com/Prathmesh2492004/weather-aware-truck-routing"><img src="assets/card-weather.svg" width="49%" alt="Weather-Aware Truck Routing: ranks routes by forecast weather at each checkpoint ETA. Django, React, Leaflet"/></a>
 </p>
 
-<p align="center"><sub>Click a card to open its repository. Live demos: <a href="https://kisaansathi-two.vercel.app">KisaanSathi</a> · <a href="https://prathmesh2492004.github.io/abacus-practice-studio/">Abacus Practice Studio</a></sub></p>
+<p align="center"><sub>Click a card to open its repository. Live demos: <a href="https://kisaansathi-two.vercel.app">KisaanSathi</a> · <a href="https://prathmesh-brain-tumor.vercel.app">Brain Tumor Detection</a> · <a href="https://careersage-ai.vercel.app">CareerSage AI</a> · <a href="https://prathmesh2492004.github.io/abacus-practice-studio/">Abacus Practice Studio</a></sub></p>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -62,7 +62,7 @@ I'm a software developer who builds backend services and full-stack applications
 | Project | Description | Stack |
 |---|---|---|
 | [Abacus Practice Studio](https://prathmesh2492004.github.io/abacus-practice-studio/) | Practice web app with 11 modes, Level 1-10 mock exams, voice answers and printable worksheets | JavaScript |
-| [Brain Tumor Detection](https://github.com/Prathmesh2492004/Brain-Tumor-Detection) | CNN classifier for brain MRI scans, 92%+ accuracy (team project) | TensorFlow, Python |
+| [DukaanDost](https://github.com/Prathmesh2492004/DukaanDost) | Billing, stock and khata for kirana shops: barcode POS, GST invoices, row-locked transactions | React, Node.js, Express, MySQL |
 | [Intellix AI](https://github.com/Prathmesh2492004/Intellix-AI) | Desktop chat assistant with multi-turn context (team project) | Python, Tkinter, Gemini API |
 | [E-commerce Analytics](https://github.com/Prathmesh2492004/Ecommerce-Sales-Customer-Analytics), [Vendor Performance](https://github.com/Prathmesh2492004/Vendor-Performance-Analysis), [HR Analytics](https://github.com/Prathmesh2492004/HR-Analytics-Dashboard) | Data analysis and interactive dashboards | SQL, Python, Power BI |
 | [Portfolio](https://github.com/Prathmesh2492004/portfolio) | Personal portfolio site | React, Vite |

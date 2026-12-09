@@ -10,30 +10,30 @@ from theme import FONT, THEMES, panel, svg, t, text_width, wrap
 OUT = "assets"
 
 PROJECTS = [
-    ("devassist", "DevAssist", "AI · Backend",
-     "Answers questions about any codebase with file-and-line citations, and reviews every pull "
-     "request automatically through a GitHub App. Slow work runs in background workers.",
-     ["FastAPI", "Next.js", "PostgreSQL + pgvector", "Redis", "Celery", "Claude API", "Docker"]),
     ("kisaansathi", "KisaanSathi", "Live",
      "Tells farmers which of 12 government schemes they qualify for, with a rule engine that "
      "explains why, plus a hybrid-search RAG chat over 21 documents in English, Marathi and Hindi.",
      ["FastAPI", "ChromaDB", "BM25", "Groq LLM", "React", "Vite"]),
-    ("weather", "Weather-Aware Truck Routing", "Full stack",
-     "Ranks up to three truck routes by the forecast weather at each checkpoint's ETA, with "
-     "load-weight rules and hours-of-service breaks, on a map with a 48-hour time slider.",
-     ["Django", "React", "OSRM", "Open-Meteo", "Leaflet"]),
-    ("dukaandost", "DukaanDost", "Full stack",
-     "Billing, stock and udhaar (khata) for kirana shops: barcode POS, GST invoices, row-locked "
-     "transactions so two counters can't sell the last item, and demand forecasting.",
-     ["React", "Tailwind", "Node.js", "Express", "MySQL", "JWT"]),
+    ("devassist", "DevAssist", "AI · Backend",
+     "Answers questions about any codebase with file-and-line citations, and reviews every pull "
+     "request automatically through a GitHub App. Slow work runs in background workers.",
+     ["FastAPI", "Next.js", "PostgreSQL + pgvector", "Redis", "Celery", "Claude API", "Docker"]),
+    ("braintumor", "Brain Tumor Detection", "Live",
+     "Classifies brain MRI scans into glioma, meningioma, pituitary or no tumour at 95% test "
+     "accuracy (1,311 scans), with a Grad-CAM heatmap of the region behind each prediction.",
+     ["Keras", "VGG16", "NumPy", "Grad-CAM", "Flask", "Vercel"]),
+    ("careersage", "CareerSage AI", "Live",
+     "Career guidance for Class 10 and 12 students: marks, a 20-question aptitude test and an "
+     "interest inventory become the top three of 11 careers, with why each one fits.",
+     ["scikit-learn", "Flask", "React", "Vite", "Vercel"]),
     ("fuel", "Fuel Route API", "Backend",
      "Plans a US truck route and picks the cheapest fuel stops for a 500-mile range from about "
      "6,600 geocoded truck stops, using one routing call per route.",
      ["Django", "Python", "OSRM", "GeoJSON", "Leaflet"]),
-    ("careersage", "CareerSage AI", "Machine learning",
-     "Recommends career paths for 10th and 12th grade students from their marks and a "
-     "15-question aptitude test, using a Random Forest model behind a Flask API.",
-     ["scikit-learn", "Flask", "React", "SQLite"]),
+    ("weather", "Weather-Aware Truck Routing", "Full stack",
+     "Ranks up to three truck routes by the forecast weather at each checkpoint's ETA, with "
+     "load-weight rules and hours-of-service breaks, on a map with a 48-hour time slider.",
+     ["Django", "React", "OSRM", "Open-Meteo", "Leaflet"]),
 ]
 
 
