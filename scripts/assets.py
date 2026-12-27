@@ -18,6 +18,10 @@ PROJECTS = [
      "Answers questions about any codebase with file-and-line citations, and reviews every pull "
      "request automatically through a GitHub App. Slow work runs in background workers.",
      ["FastAPI", "Next.js", "PostgreSQL + pgvector", "Redis", "Celery", "Claude API", "Docker"]),
+    ("factorymind", "FactoryMind", "Live",
+     "Finds machine faults from live sensor data. AI agents then diagnose the problem from the "
+     "manuals and plan the repair, and a human approves every work order.",
+     ["FastAPI", "LangGraph", "MQTT", "TimescaleDB", "pgvector", "Next.js"]),
     ("braintumor", "Brain Tumor Detection", "Live",
      "Classifies brain MRI scans into glioma, meningioma, pituitary or no tumour at 95% test "
      "accuracy (1,311 scans), with a Grad-CAM heatmap of the region behind each prediction.",
@@ -26,10 +30,6 @@ PROJECTS = [
      "Career guidance for Class 10 and 12 students: marks, a 20-question aptitude test and an "
      "interest inventory become the top three of 11 careers, with why each one fits.",
      ["scikit-learn", "Flask", "React", "Vite", "Vercel"]),
-    ("fuel", "Fuel Route API", "Backend",
-     "Plans a US truck route and picks the cheapest fuel stops for a 500-mile range from about "
-     "6,600 geocoded truck stops, using one routing call per route.",
-     ["Django", "Python", "OSRM", "GeoJSON", "Leaflet"]),
     ("weather", "Weather-Aware Truck Routing", "Full stack",
      "Ranks up to three truck routes by the forecast weather at each checkpoint's ETA, with "
      "load-weight rules and hours-of-service breaks, on a map with a 48-hour time slider.",
@@ -73,10 +73,10 @@ def header(mode):
 
 
 TIMELINE = [
-    ("Aug 2026 - now", "Software Developer Intern", "Nova IoT Systems · Pune", True, [
-        "Developing applications that turn live IoT sensor data into clear, actionable results for end users",
-        "Building React.js dashboards and visualizations for real-time device data",
-        "Working with hardware teams to connect device data feeds into the application layer"]),
+    ("Aug 2026 - Dec 2026", "Software Developer Intern", "Nova IoT Systems · Pune", False, [
+        "Developed applications that turn live IoT sensor data into clear, actionable results for end users",
+        "Built React.js dashboards and visualizations for real-time device data",
+        "Worked with hardware teams to connect device data feeds into the application layer"]),
     ("Jan 2026 - May 2026", "Front-end Developer Intern", "ITM Department, MIT ADT University · Pune", False, [
         "Developed and maintained a React.js web application for the ITM Department",
         "Implemented forms, dashboards and authentication UI with API integration"]),
@@ -107,8 +107,8 @@ def timeline(mode):
     H = y - 6
     b = [panel(W, H, c, 12)]
     b.append(f'<rect x="{LX - 1}" y="{marks[0]}" width="2" height="{marks[-1] - marks[0]}" fill="{c["border"]}"/>')
-    for i, m in enumerate(marks):
-        if i == 0:
+    for m, (_, _, _, current, _) in zip(marks, TIMELINE):
+        if current:
             b.append(f'<circle cx="{LX}" cy="{m}" r="9" fill="{c["live_bg"]}"/>')
             b.append(f'<circle cx="{LX}" cy="{m}" r="5" fill="{c["live"]}"/>')
         else:

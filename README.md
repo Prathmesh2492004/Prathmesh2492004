@@ -27,7 +27,7 @@
 I'm a software developer who builds backend services and full-stack applications end to end: REST APIs in **FastAPI, Django and Node.js**, background workers with **Celery and Redis**, **PostgreSQL and MySQL** data models, retrieval-augmented generation (RAG) over real documents, and **React / Next.js** front ends.
 
 - **Looking for:** Full-time Software Engineer roles: Python backend, full stack, AI/ML engineering
-- **Currently:** Software Developer Intern at Nova IoT Systems, Pune (since Aug 2026)
+- **Recent experience:** Software Developer Intern at Nova IoT Systems, Pune (Aug to Dec 2026)
 - **Education:** B.Tech, Computer Science Engineering, MIT ADT University (2026)
 - **Location:** Pune, India · open to relocation
 - **Resume:** [Download PDF](https://portfolio-five-tan-v5c50lk83a.vercel.app/Prathmesh_Bhilegaonkar_Resume.pdf)
@@ -35,7 +35,7 @@ I'm a software developer who builds backend services and full-stack applications
 ## Experience and education
 
 <p align="center">
-  <img src="assets/experience.svg" width="100%" alt="Software Developer Intern, Nova IoT Systems, Pune (Aug 2026 to now): applications that turn live IoT sensor data into actionable results, React.js dashboards for real-time device data, connecting device data feeds into the application layer. Front-end Developer Intern, ITM Department, MIT ADT University (Jan to May 2026): React.js web application with forms, dashboards and authentication UI. B.Tech Computer Science Engineering, MIT ADT University (2026). Diploma in Information Technology, Pimpri Chinchwad Polytechnic (2023, 79%)."/>
+  <img src="assets/experience.svg" width="100%" alt="Software Developer Intern, Nova IoT Systems, Pune (Aug to Dec 2026): applications that turn live IoT sensor data into actionable results, React.js dashboards for real-time device data, connecting device data feeds into the application layer. Front-end Developer Intern, ITM Department, MIT ADT University (Jan to May 2026): React.js web application with forms, dashboards and authentication UI. B.Tech Computer Science Engineering, MIT ADT University (2026). Diploma in Information Technology, Pimpri Chinchwad Polytechnic (2023, 79%)."/>
 </p>
 
 ## Featured projects
@@ -45,15 +45,15 @@ I'm a software developer who builds backend services and full-stack applications
   <a href="https://github.com/Prathmesh2492004/devassist"><img src="assets/card-devassist.svg" width="49%" alt="DevAssist: codebase Q&amp;A with citations and automatic pull request reviews. FastAPI, Next.js, PostgreSQL + pgvector, Redis, Celery"/></a>
 </p>
 <p align="center">
+  <a href="https://github.com/Prathmesh2492004/factorymind"><img src="assets/card-factorymind.svg" width="49%" alt="FactoryMind (live): predictive maintenance for IoT machines with AI agents and human approval. FastAPI, LangGraph, MQTT, TimescaleDB, Next.js"/></a>
   <a href="https://github.com/Prathmesh2492004/Brain-Tumor-Detection"><img src="assets/card-braintumor.svg" width="49%" alt="Brain Tumor Detection (live): VGG16 MRI classifier, 95% test accuracy, with Grad-CAM heatmaps. Keras, NumPy, Flask"/></a>
-  <a href="https://github.com/Prathmesh2492004/CareerSageAI"><img src="assets/card-careersage.svg" width="49%" alt="CareerSage AI (live): top three careers from marks, an aptitude test and interests. scikit-learn, Flask, React"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Prathmesh2492004/spotter-fuel-route"><img src="assets/card-fuel.svg" width="49%" alt="Fuel Route API: cheapest fuel stops along a US truck route. Django, OSRM"/></a>
+  <a href="https://github.com/Prathmesh2492004/CareerSageAI"><img src="assets/card-careersage.svg" width="49%" alt="CareerSage AI (live): top three careers from marks, an aptitude test and interests. scikit-learn, Flask, React"/></a>
   <a href="https://github.com/Prathmesh2492004/weather-aware-truck-routing"><img src="assets/card-weather.svg" width="49%" alt="Weather-Aware Truck Routing: ranks routes by forecast weather at each checkpoint ETA. Django, React, Leaflet"/></a>
 </p>
 
-<p align="center"><sub>Click a card to open its repository. Live demos: <a href="https://kisaansathi-two.vercel.app">KisaanSathi</a> · <a href="https://prathmesh-brain-tumor.vercel.app">Brain Tumor Detection</a> · <a href="https://careersage-ai.vercel.app">CareerSage AI</a> · <a href="https://prathmesh2492004.github.io/abacus-practice-studio/">Abacus Practice Studio</a></sub></p>
+<p align="center"><sub>Click a card to open its repository. Live demos: <a href="https://kisaansathi-two.vercel.app">KisaanSathi</a> · <a href="https://factorymind-eosin.vercel.app">FactoryMind</a> · <a href="https://prathmesh-brain-tumor.vercel.app">Brain Tumor Detection</a> · <a href="https://careersage-ai.vercel.app">CareerSage AI</a> · <a href="https://prathmesh2492004.github.io/abacus-practice-studio/">Abacus Practice Studio</a></sub></p>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -63,6 +63,7 @@ I'm a software developer who builds backend services and full-stack applications
 |---|---|---|
 | [Abacus Practice Studio](https://prathmesh2492004.github.io/abacus-practice-studio/) | Practice web app with 11 modes, Level 1-10 mock exams, voice answers and printable worksheets | JavaScript |
 | [DukaanDost](https://github.com/Prathmesh2492004/DukaanDost) | Billing, stock and khata for kirana shops: barcode POS, GST invoices, row-locked transactions | React, Node.js, Express, MySQL |
+| [Fuel Route API](https://github.com/Prathmesh2492004/spotter-fuel-route) | Plans a US truck route and picks the cheapest fuel stops on the way | Django, OSRM |
 | [Intellix AI](https://github.com/Prathmesh2492004/Intellix-AI) | Desktop chat assistant with multi-turn context (team project) | Python, Tkinter, Gemini API |
 | [E-commerce Analytics](https://github.com/Prathmesh2492004/Ecommerce-Sales-Customer-Analytics), [Vendor Performance](https://github.com/Prathmesh2492004/Vendor-Performance-Analysis), [HR Analytics](https://github.com/Prathmesh2492004/HR-Analytics-Dashboard) | Data analysis and interactive dashboards | SQL, Python, Power BI |
 | [Portfolio](https://github.com/Prathmesh2492004/portfolio) | Personal portfolio site | React, Vite |
